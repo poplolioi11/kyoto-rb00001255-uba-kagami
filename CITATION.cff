@@ -1,0 +1,47 @@
+{
+ "cff-version": "1.2.0",
+ "message": "Please cite this version of the dataset.",
+ "type": "dataset",
+ "authors": [
+  {
+   "family-names": "Chu",
+   "given-names": "Chen-Yu",
+   "orcid": "https://orcid.org/0009-0003-9738-6914"
+  }
+ ],
+ "title": "《うはかかみ》（京都大學富士川文庫 RB00001255，刊本） / Uba kagami — A Printed Japanese Guide to Wet Nursing",
+ "version": "0.2.0",
+ "date-released": "2026-12-29",
+ "license": "CC-BY-4.0",
+ "repository-code": "https://github.com/poplolioi11/kyoto-rb00001255-uba-kagami",
+ "url": "https://github.com/poplolioi11/kyoto-rb00001255-uba-kagami/releases/tag/v0.2.0",
+ "keywords": [
+  "富士川文庫",
+  "Fujikawa Collection",
+  "京都大學",
+  "Kyoto University",
+  "うはかかみ",
+  "Uba kagami",
+  "數位人文",
+  "Digital humanities",
+  "文獻學",
+  "Textual scholarship",
+  "日本醫籍",
+  "Japanese medical history",
+  "醫學史",
+  "History of medicine",
+  "逐欄轉錄",
+  "Transcription",
+  "刊本",
+  "Printed books",
+  "岡了叔",
+  "乳母",
+  "Wet nurses",
+  "哺乳",
+  "Breastfeeding",
+  "假名",
+  "Kana",
+  "旁訓",
+  "Reading glosses"
+ ]
+}

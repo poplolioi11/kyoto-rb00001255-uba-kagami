@@ -1,0 +1,289 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>《うはかかみ》（京都大學富士川文庫 RB00001255，刊本） / Uba kagami — A Printed Japanese Guide to Wet Nursing</title>
+        <editor>Chu, Chen-Yu</editor>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Chu, Chen-Yu</publisher>
+        <date>2026-12-29</date>
+        <availability>
+          <p>CC BY 4.0 for editorial contributions only.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <p>『うはかかみ』（京都大学附属図書館所蔵）を翻刻・編集。 https://rmda.kulib.kyoto-u.ac.jp/item/rb00001255 岡了叔校，刊年未詳</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <ab>
+        <pb n="001" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001255/canvas/p1"/>
+        <lb n="001R01"/>
+        <seg type="column" xml:id="u001R01">〔岡了叔校〕う〖口〗かゝみ</seg>
+        <pb n="002" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001255/canvas/p2"/>
+        <lb n="002R01"/>
+        <seg type="column" xml:id="u002R01">〖口〗かゝみ　岡了叔校</seg>
+        <lb n="002L01"/>
+        <seg type="column" xml:id="u002L01">〔岡了叔校〕う〖口〗かゝみ</seg>
+        <pb n="003" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001255/canvas/p3"/>
+        <lb n="003R01"/>
+        <seg type="column" xml:id="u003R01">う〖は〗〖か〗ゝみ</seg>
+        <pb n="004" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001255/canvas/p4"/>
+        <lb n="004L01"/>
+        <seg type="column" xml:id="u004L01">う〖は〗かゝみ</seg>
+        <lb n="004L02"/>
+        <seg type="column" xml:id="u004L02">岡了叔校</seg>
+        <lb n="004L03"/>
+        <seg type="column" xml:id="u004L03">乳母乃脉〔〖ミやく〗〕〖大き〗く滑〔〖くわつ〗〕にして力〖も〗ある〖躰〗よし</seg>
+        <lb n="004L04"/>
+        <seg type="column" xml:id="u004L04">〖申〗こと</seg>
+        <lb n="004L05"/>
+        <seg type="column" xml:id="u004L05">乳〖ふ〗さ高からすひくからすよきほとにつき</seg>
+        <lb n="004L06"/>
+        <seg type="column" xml:id="u004L06">左右〖ひとし〗くそろひ〖ゐ〗るをよしとす</seg>
+        <lb n="004L07"/>
+        <seg type="column" xml:id="u004L07">乳乃〖かた〗ちハ椀〔わん〕をふせたることくう〖すき〗青筋〔あをすぢ〕</seg>
+        <lb n="004L08"/>
+        <seg type="column" xml:id="u004L08">たかく乳小〖房〗やあつ〖く〗て左右〖に〗乳の根乃〖間〗</seg>
+        <pb n="005" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001255/canvas/p5"/>
+        <lb n="005R01"/>
+        <seg type="column" xml:id="u005R01">せまく堅固〔〖けんこ〗〕よくきめ細く骨ふとく〖色〗あひ</seg>
+        <lb n="005R02"/>
+        <seg type="column" xml:id="u005R02">長く氣ゆたかなる〖躰〗よしと云</seg>
+        <lb n="005R03"/>
+        <seg type="column" xml:id="u005R03">乳の〖つら〗小く乳乃穴四ツ五ツ有りて〖はや〗く</seg>
+        <lb n="005R04"/>
+        <seg type="column" xml:id="u005R04">〖ちしる〗〖程〗⟦缺⟧こと</seg>
+        <lb n="005R05"/>
+        <seg type="column" xml:id="u005R05">首ひ〖きしまつ〗て〖前〗髪〖かし〗高く毛乃ふとき</seg>
+        <lb n="005R06"/>
+        <seg type="column" xml:id="u005R06">〖とよし〗と云</seg>
+        <lb n="005R07"/>
+        <seg type="column" xml:id="u005R07">両眼上下乃まふたあ〖つ〗く目の深きものは</seg>
+        <lb n="005R08"/>
+        <seg type="column" xml:id="u005R08">乳よく出るものなり</seg>
+        <lb n="005R09"/>
+        <seg type="column" xml:id="u005R09">足乃ふくらはき〖志つと〗なく〖たつやうに〗ある</seg>
+        <lb n="005L01"/>
+        <seg type="column" xml:id="u005L01">〖者〗乳よく出るものなり</seg>
+        <lb n="005L02"/>
+        <seg type="column" xml:id="u005L02">乳母の脉弦〔げん〕なるものハ悪しすこし〖よく〗も</seg>
+        <lb n="005L03"/>
+        <seg type="column" xml:id="u005L03">〖渋〗たれハいろ〖不〗と乳よく出るとも〖味〗不足〖す〗</seg>
+        <lb n="005L04"/>
+        <seg type="column" xml:id="u005L04">るもの〖おほ〗く〖尤〗病〖おこ〗るものなり</seg>
+        <lb n="005L05"/>
+        <seg type="column" xml:id="u005L05">小便頻數〔たび〳〵〕するハ乳乃かたちよしといへとも乳</seg>
+        <lb n="005L06"/>
+        <seg type="column" xml:id="u005L06">はやく不足〖しす〗るものな〖る也〗</seg>
+        <lb n="005L07"/>
+        <seg type="column" xml:id="u005L07">乳乃根に黒き垢〔あか〕ある〖かまた〗ハ鼻〔はな〕の先また〖耳〗</seg>
+        <lb n="005L08"/>
+        <seg type="column" xml:id="u005L08">黒〖かく〗毛のある小〖垢〗有るハ毒〔どく〕あり悪し</seg>
+        <lb n="005L09"/>
+        <seg type="column" xml:id="u005L09">白眼潤〔うるふ〕ひなく〖乾〗〔〖かわ〗〕有るハ乳よく出〖つ〗るともはやく</seg>
+        <pb n="006" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001255/canvas/p6"/>
+        <lb n="006R01"/>
+        <seg type="column" xml:id="u006R01">〖とま〗るなり</seg>
+        <lb n="006R02"/>
+        <seg type="column" xml:id="u006R02">瞳〔ひとみ〕高乃女ハ乳よくあれとも〖ほ〗と〖をくなれ〗</seg>
+        <lb n="006R03"/>
+        <seg type="column" xml:id="u006R03">ものなりと</seg>
+        <lb n="006R04"/>
+        <seg type="column" xml:id="u006R04">生質〖あ〗しきものは乳よく出るとも〖きこえ〗て</seg>
+        <lb n="006R05"/>
+        <seg type="column" xml:id="u006R05">濃し此〖あしき〗乳をのむ兒は必壅滯〔ようたい〕して</seg>
+        <lb n="006R06"/>
+        <seg type="column" xml:id="u006R06">吐乳〔と〖にう〗〕するものなり〖もと〗兒ハ氣分〖振るさる〗</seg>
+        <lb n="006R07"/>
+        <seg type="column" xml:id="u006R07">女人なり〖まして〗ハ醫乃禁〔きん〕を破りて悪食する</seg>
+        <lb n="006R08"/>
+        <seg type="column" xml:id="u006R08">故なる〖也〗</seg>
+        <lb n="006R09"/>
+        <seg type="column" xml:id="u006R09">生質よく乳も〖まんそ〗く出るとも腋臭〔わきが〕ある者ハ</seg>
+        <lb n="006L01"/>
+        <seg type="column" xml:id="u006L01">悪し</seg>
+        <lb n="006L02"/>
+        <seg type="column" xml:id="u006L02">乳ふさ高く〖附〗たるありひくく付たるあり</seg>
+        <lb n="006L03"/>
+        <seg type="column" xml:id="u006L03">〖とも〗何〖れかた〗乳乃ものハい〖ふともなく〗悪し</seg>
+        <lb n="006L04"/>
+        <seg type="column" xml:id="u006L04">乳ふさ大〖にして〗下〖りた〗るハ乳出るといへとも</seg>
+        <lb n="006L05"/>
+        <seg type="column" xml:id="u006L05">〖うす〗きものなり〖あしく〗</seg>
+        <lb n="006L06"/>
+        <seg type="column" xml:id="u006L06">乳〖かしら〗大きなるは乳よく出るとも一〖度〗を</seg>
+        <lb n="006L07"/>
+        <seg type="column" xml:id="u006L07">〖却て〗不足するものなりと</seg>
+        <lb n="006L08"/>
+        <seg type="column" xml:id="u006L08">乳よく出るとも〖姙して居る奴〗ハはやく〖薄〗る</seg>
+        <lb n="006L09"/>
+        <seg type="column" xml:id="u006L09">ものなり</seg>
+        <pb n="007" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001255/canvas/p7"/>
+        <lb n="007R01"/>
+        <seg type="column" xml:id="u007R01">乳を盃に取てみ〖分小〗□して〖よく見〗ゆる</seg>
+        <lb n="007R02"/>
+        <seg type="column" xml:id="u007R02">やうに能〖分〗あ〖て〗乳をこし色清ら〖さる〗〖程〗よし</seg>
+        <lb n="007R03"/>
+        <seg type="column" xml:id="u007R03">〖中〗をすへく乳〖つとき〗を上品と云</seg>
+        <lb n="007R04"/>
+        <seg type="column" xml:id="u007R04">味〖うすく〗して乳乃〖こくもなく〗〖色〗ハ〖匂〗ひ</seg>
+        <lb n="007R05"/>
+        <seg type="column" xml:id="u007R05">たかきものなり</seg>
+        <lb n="007R06"/>
+        <seg type="column" xml:id="u007R06">乳乃よき乳母といへとも厚味〔こうミ〕をおほく食せ</seg>
+        <lb n="007R07"/>
+        <seg type="column" xml:id="u007R07">〖む〗は乳あしくなる〖れ〗それを兒〖目に〗うつして</seg>
+        <lb n="007R08"/>
+        <seg type="column" xml:id="u007R08">見れハ〖其〗の色うす〖くぬ〗乃とな〖る事〗あ〖ふら〗</seg>
+        <lb n="007R09"/>
+        <seg type="column" xml:id="u007R09">きつ〖くに〗やあり先ハ厚味をとゝめて淡味〔たんミ〕</seg>
+        <lb n="007L01"/>
+        <seg type="column" xml:id="u007L01">乃〖み〗食すれハ〖抱す〗人のよき乳と成なり</seg>
+        <lb n="007L02"/>
+        <seg type="column" xml:id="u007L02">乳に臭ひいろ〳〵あり〖其〗中〖小便〗と〖清〗けれハ</seg>
+        <lb n="007L03"/>
+        <seg type="column" xml:id="u007L03">〖初め分〗るものなり〖先〗ハ湯煎〔ゆせん〕〖にかく〗れハ〖うか〗</seg>
+        <lb n="007L04"/>
+        <seg type="column" xml:id="u007L04">ひ出るもの〖ふつと〗湯煎して薄くなる〖程〗</seg>
+        <lb n="007L05"/>
+        <seg type="column" xml:id="u007L05">よしと云〖まつ〗湯煎〖め〗くい〖ゝ〗ほと久し〖く〗</seg>
+        <lb n="007L06"/>
+        <seg type="column" xml:id="u007L06">〖宜〗とも臭氣〖付〗て兒を〖病しむ〗と</seg>
+        <lb n="007L07"/>
+        <seg type="column" xml:id="u007L07">乳を盃に〖うけ〗日にうつし見るにいろ〖青〗き</seg>
+        <lb n="007L08"/>
+        <seg type="column" xml:id="u007L08">あり盃乃色〖何らすして〗あ〖き〗乳のむら</seg>
+        <lb n="007L09"/>
+        <seg type="column" xml:id="u007L09">さき色〖有〗りあるひハ〖すす〗けたるやうに見ゆる</seg>
+        <pb n="008" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001255/canvas/p8"/>
+        <lb n="008R01"/>
+        <seg type="column" xml:id="u008R01">阿りこの乳濃してあしく</seg>
+        <lb n="008R02"/>
+        <seg type="column" xml:id="u008R02">乳つよくよく出るといへとも肩に〖凝〗阿る</seg>
+        <lb n="008R03"/>
+        <seg type="column" xml:id="u008R03">ものハはやくとまるなり</seg>
+        <lb n="008R04"/>
+        <seg type="column" xml:id="u008R04">乳乃色〖黄〗きは毒あり〖まて〗いろ〖はうす〗るハ</seg>
+        <lb n="008R05"/>
+        <seg type="column" xml:id="u008R05">悪し</seg>
+        <lb n="008R06"/>
+        <seg type="column" xml:id="u008R06">湯煎〖あし〗く毛を燒〔やく〕やうなる〖にほ〗ひあるを</seg>
+        <lb n="008R07"/>
+        <seg type="column" xml:id="u008R07">毒ありて大に阿しく</seg>
+        <lb n="008R08"/>
+        <seg type="column" xml:id="u008R08">味あま〖過そ〗小児よく吐乳するものなりと</seg>
+        <lb n="008R09"/>
+        <seg type="column" xml:id="u008R09">ま〖さかし〗〖毒〗介〖する〗き色あり先ハ其乳母に</seg>
+        <lb n="008L01"/>
+        <seg type="column" xml:id="u008L01">持病ある故なり〖血液〗有〖餘〗し味酸きものハ</seg>
+        <lb n="008L02"/>
+        <seg type="column" xml:id="u008L02">乳〖毒し〗て阿しく</seg>
+        <lb n="008L03"/>
+        <seg type="column" xml:id="u008L03">ちふさ〖こつれ〗く〖硬〗く〖うす〗なる〖をよし〗と云</seg>
+        <lb n="008L04"/>
+        <seg type="column" xml:id="u008L04">〖粒〗〔〖つふ〗〕あるをその〖ときうく〗ものハ阿し〖くかた〗く</seg>
+        <lb n="008L05"/>
+        <seg type="column" xml:id="u008L05">〖片より〗ま〖る〗く小〖ふ〗く川を〖束〗るとよし</seg>
+        <lb n="008L06"/>
+        <seg type="column" xml:id="u008L06">乳〖ふさし〗く〖瘤〗あるもの多し古人乳〖樓〗〔〖ちろう〗〕といふ</seg>
+        <lb n="008L07"/>
+        <seg type="column" xml:id="u008L07">指の〖うへに〗のせてうこかさるものハ後〖かならす〗</seg>
+        <lb n="008L08"/>
+        <seg type="column" xml:id="u008L08">う〖ち〗に〖なるさく若〗き乃〖人かしこき〗ものなり</seg>
+        <lb n="008L09"/>
+        <seg type="column" xml:id="u008L09">人〖へむ〗を〖こめ〗川〖らる〗こと〖ある〗ものなる也</seg>
+        <pb n="009" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001255/canvas/p9"/>
+        <lb n="009R01"/>
+        <seg type="column" xml:id="u009R01">乳乃房の色羊羹〔〖やうかん〗〕いろ乃やうなる〖躰〗よしとす</seg>
+        <lb n="009R02"/>
+        <seg type="column" xml:id="u009R02">黒き〖うら〗にやあり〖なれ〗ハあしく</seg>
+        <lb n="009R03"/>
+        <seg type="column" xml:id="u009R03">房乃中〖かし〗汁目の〖ふつ〗あり〖成なくな〗る</seg>
+        <lb n="009R04"/>
+        <seg type="column" xml:id="u009R04">〖分〗ハよし〖三つ〗汁目より汁出〖く〗俗に云乳</seg>
+        <lb n="009R05"/>
+        <seg type="column" xml:id="u009R05">むし〖ゆ〗なる〖事〗阿り</seg>
+        <lb n="009R06"/>
+        <seg type="column" xml:id="u009R06">小児乃齒〔ハ〕〖かはへ〗く初め出ることありこれ〖躰〗</seg>
+        <lb n="009R07"/>
+        <seg type="column" xml:id="u009R07">〖とも〗小児〖にまさる〗をいふ〖ときはわるし〗と小児</seg>
+        <lb n="009R08"/>
+        <seg type="column" xml:id="u009R08">乃〖くせ〗ハ〖毒〗なり〖かきつく〗ともこと〳〵〖あらし〗也</seg>
+        <lb n="009R09"/>
+        <seg type="column" xml:id="u009R09">〖故〗なり是ハ乳乃〖汲む兒に〗有るひ〖を〗濕氣〔しつけ〕と</seg>
+        <lb n="009L01"/>
+        <seg type="column" xml:id="u009L01">〖ふくむ〗中に至る〖厚〗し</seg>
+        <lb n="009L02"/>
+        <seg type="column" xml:id="u009L02">乳の〖汲〗乃色ハ〖ほん〗の〖つや〗したるをよしと云</seg>
+        <lb n="009L03"/>
+        <seg type="column" xml:id="u009L03">すへて乳〖かしらに〗ほ〖ち〗くと汁目出ること</seg>
+        <lb n="009L04"/>
+        <seg type="column" xml:id="u009L04">あり〖あつらた〗きハよし粒あるハ後〖その孔を〗</seg>
+        <lb n="009L05"/>
+        <seg type="column" xml:id="u009L05">下より汁出〖て〗いたむものなり俗に乳乃</seg>
+        <lb n="009L06"/>
+        <seg type="column" xml:id="u009L06">實を吸〔すひ〕出〖す〗といへとも〖心得しかたし〗と</seg>
+        <lb n="009L07"/>
+        <seg type="column" xml:id="u009L07">乳乃くちハ〖房さへとり〗こと〖房ら〗さるは</seg>
+        <lb n="009L08"/>
+        <seg type="column" xml:id="u009L08">あしく</seg>
+        <lb n="009L09"/>
+        <seg type="column" xml:id="u009L09">乳〖ハ此〗の〖ぬ〗き出るあり〖すへて〗ひきし</seg>
+        <pb n="010" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001255/canvas/p10"/>
+        <lb n="010R01"/>
+        <seg type="column" xml:id="u010R01">ちふさに〖浮き〗〖た〗る阿りい〖づれ〗も害をな</seg>
+        <lb n="010R02"/>
+        <seg type="column" xml:id="u010R02">す〖もの〗と〖情ふかく〗ハ乳出つくして〖後〗</seg>
+        <lb n="010R03"/>
+        <seg type="column" xml:id="u010R03">〖うら〗と</seg>
+        <lb n="010R04"/>
+        <seg type="column" xml:id="u010R04">両乳乃〖間〗一握程入るほと〖廣〗き〖にて〗よし</seg>
+        <lb n="010R05"/>
+        <seg type="column" xml:id="u010R05">中〖と〗皮〔ひ〕肉〔〖にく〗〕あつきハあしく格別うすきも</seg>
+        <lb n="010R06"/>
+        <seg type="column" xml:id="u010R06">悪し〖薄〗皮〔〖うすかは〗〕乃もの大〖く痩せうこ〗めて</seg>
+        <lb n="010R07"/>
+        <seg type="column" xml:id="u010R07">肌〔はた〕のいろうすく黒し乳よく足〖らす〗長</seg>
+        <lb n="010R08"/>
+        <seg type="column" xml:id="u010R08">久〖せぬ〗ものなりと</seg>
+        <lb n="010L01"/>
+        <seg type="column" xml:id="u010L01">了叔乃君ハもとより〖醫道〗に〖こゝろさし〗深</seg>
+        <lb n="010L02"/>
+        <seg type="column" xml:id="u010L02">くおはして〖わさにつき〗ハさらにもい〖は〗て</seg>
+        <lb n="010L03"/>
+        <seg type="column" xml:id="u010L03">くすし乃〖さま〗たすけある〖をも〗ひろくお</seg>
+        <lb n="010L04"/>
+        <seg type="column" xml:id="u010L04">〖もはれ〗〖たれかため〗てゆくこと〖なく世〗乃〖やまひ〗</seg>
+        <lb n="010L05"/>
+        <seg type="column" xml:id="u010L05">〖治し給ふ〗〖濟人〗のあらはしものともしら</seg>
+        <lb n="010L06"/>
+        <seg type="column" xml:id="u010L06">れすその間に人〖抱られ〗と〖その〗人の〖ゆと〗く</seg>
+        <lb n="010L07"/>
+        <seg type="column" xml:id="u010L07">して志〖ら母〗乃〖こと〗かく阿るをあ〖つら〗</seg>
+        <lb n="010L08"/>
+        <seg type="column" xml:id="u010L08">為し下のいやし〖き阿らさる〗は児を〖もる〗人の</seg>
+        <lb n="010L09"/>
+        <seg type="column" xml:id="u010L09">こゝろを〖らひ〗とあるへき〖や〗とた〖ま〗ひて</seg>
+        <pb n="011" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001255/canvas/p11"/>
+        <lb n="011R01"/>
+        <seg type="column" xml:id="u011R01">〖きゝ〗てひ〖持ふ〗〖好ん〗て〖よ〗て〖はしること〗〖む〗</seg>
+        <lb n="011R02"/>
+        <seg type="column" xml:id="u011R02">〖さて〗〖成たるらし〗ぬこハさき〖に〗父君乃あら</seg>
+        <lb n="011R03"/>
+        <seg type="column" xml:id="u011R03">〖はし〗給ひし小児戒といふ文〖の〗あ〖はせ〗</seg>
+        <lb n="011R04"/>
+        <seg type="column" xml:id="u011R04">て〖川〗〖た〗る児〖等〗〖らふ廣〗よ〖りくてあるへ〗して</seg>
+        <lb n="011R05"/>
+        <seg type="column" xml:id="u011R05">〖たゝ心〗乃〖こゝろ〗さしと〖け〗〖淺人〗てのう〖ち居〗</seg>
+        <lb n="011R06"/>
+        <seg type="column" xml:id="u011R06">〖ぬ〗〖さし〗の〖書すれ〗はに〖い付作る〗〖こと〗を〖疑〗</seg>
+        <lb n="011R07"/>
+        <seg type="column" xml:id="u011R07">〖てん〗〖保〗四乃としきさらき〖よ〗信〖廣〗しるす</seg>
+      </ab>
+    </body>
+  </text>
+</TEI>
